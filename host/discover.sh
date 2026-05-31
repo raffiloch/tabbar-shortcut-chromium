@@ -1,10 +1,10 @@
 #!/bin/bash
-# Discovers accessibility elements in Chrome's toolbar
-# Run this with Chrome in foreground to find the vertical tabs toggle button name
+# Discovers accessibility elements in Chromium's toolbar
+# Run this with Chromium in foreground to find the vertical tabs toggle button name
 
 osascript -e '
 tell application "System Events"
-    tell process "Google Chrome"
+    tell process "Chromium"
         set output to ""
         try
             set toolbarItems to every UI element of toolbar 1 of window 1
